@@ -3,7 +3,7 @@ import Home from "./components/Home"
 import "./components/styles.css"
 import Product from "./components/Products"
 import Login from "./components/Login"
-import Cart from "./components/cart"
+import Cart from "./components/Cart"
 import Products1 from "./components/Products1"
 import Signup from "./components/Signup"
 import Admin from "./components/Admin";
